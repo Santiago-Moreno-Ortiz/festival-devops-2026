@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Festival DevOps 2026</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="navbar">
+      <span class="logo">FD26</span>
+      <ul class="nav-links">
+        <li><a href="#lineup">Lineup</a></li>
+        <li><a href="#schedule">Horarios</a></li>
+        <li><a href="#tickets">Tickets</a></li>
+      </ul>
+    </nav>
+    <div class="hero-content">
+      <h1>Festival DevOps</h1>
+      <p class="subtitle">3 días de música, tecnología y comunidad</p>
+      <p class="date">15-17 Julio 2026 · Barcelona</p>
+      <div id="countdown" class="countdown">
+        <div class="countdown-item"><span id="days">00</span><span>Días</span></div>
+        <div class="countdown-item"><span id="hours">00</span><span>Horas</span></div>
+        <div class="countdown-item"><span id="minutes">00</span><span>Minutos</span></div>
+        <div class="countdown-item"><span id="seconds">00</span><span>Segundos</span></div>
+      </div>
+      <a href="#tickets" class="btn-primary">Conseguir Entradas</a>
+    </div>
+  </header>
+
+  <section id="lineup" class="section">
+    <h2>Lineup</h2>
+    <div class="lineup-grid">
+      <div class="artist-card">
+        <div class="artist-avatar" style="background: linear-gradient(135deg, #ff6b6b, #ee5a24);">KC</div>
+        <h3>Kubernetes Crew</h3>
+        <p>Orquestra beats que escalan</p>
+      </div>
+      <div class="artist-card">
+        <div class="artist-avatar" style="background: linear-gradient(135deg, #4834d4, #686de0);">DJ</div>
+        <h3>Docker Beats</h3>
+        <p>Contenedores de ritmo</p>
+      </div>
+      <div class="artist-card">
+        <div class="artist-avatar" style="background: linear-gradient(135deg, #6ab04c, #badc58);">TS</div>
+        <h3>Terraform Sound</h3>
+        <p>Infraestructura como melodía</p>
+      </div>
+      <div class="artist-card">
+        <div class="artist-avatar" style="background: linear-gradient(135deg, #f0932b, #ffbe76);">AW</div>
+        <h3>AWS Wavelength</h3>
+        <p>Sonidos en la nube</p>
+      </div>
+      <div class="artist-card">
+        <div class="artist-avatar" style="background: linear-gradient(135deg, #eb4d4b, #ff7979);">GT</div>
+        <h3>GitLab Groove</h3>
+        <p>CI/CD en cada track</p>
+      </div>
+      <div class="artist-card">
+        <div class="artist-avatar" style="background: linear-gradient(135deg, #22a6b3, #7ed6df);">PR</div>
+        <h3>Prometheus Pulse</h3>
+        <p>Monitoreo de emociones</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule" class="section section-dark">
+    <h2>Horarios</h2>
+    <div class="schedule">
+      <div class="day">
+        <h3>Día 1 · 15 Julio</h3>
+        <div class="slot"><span class="time">18:00</span> Docker Beats</div>
+        <div class="slot"><span class="time">20:00</span> Terraform Sound</div>
+        <div class="slot"><span class="time">22:30</span> Kubernetes Crew</div>
+      </div>
+      <div class="day">
+        <h3>Día 2 · 16 Julio</h3>
+        <div class="slot"><span class="time">18:00</span> GitLab Groove</div>
+        <div class="slot"><span class="time">20:00</span> Prometheus Pulse</div>
+        <div class="slot"><span class="time">22:30</span> AWS Wavelength</div>
+      </div>
+      <div class="day">
+        <h3>Día 3 · 17 Julio</h3>
+        <div class="slot"><span class="time">17:00</span> Workshop: DevOps Live</div>
+        <div class="slot"><span class="time">20:00</span> Todos los artistas</div>
+        <div class="slot"><span class="time">23:00</span> Fiesta de cierre</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tickets" class="section">
+    <h2>Tickets</h2>
+    <div class="tickets-grid">
+      <div class="ticket-card">
+        <h3>Early Bird</h3>
+        <p class="price">&euro;79</p>
+        <ul>
+          <li>Acceso 3 días</li>
+          <li>Zona general</li>
+          <li>Merch digital</li>
+        </ul>
+        <a href="#" class="btn-secondary">Comprar</a>
+      </div>
+      <div class="ticket-card featured">
+        <h3>VIP</h3>
+        <p class="price">&euro;149</p>
+        <ul>
+          <li>Acceso 3 días</li>
+          <li>Zona preferente</li>
+          <li>Meet &amp; greet</li>
+          <li>Barra libre</li>
+        </ul>
+        <a href="#" class="btn-primary">Comprar</a>
+      </div>
+      <div class="ticket-card">
+        <h3>Online</h3>
+        <p class="price">&euro;29</p>
+        <ul>
+          <li>Streaming HD</li>
+          <li>Chat exclusivo</li>
+          <li>Grabaciones</li>
+        </ul>
+        <a href="#" class="btn-secondary">Comprar</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2026 Festival DevOps. Hecho con &lt;3 y `git push --force`</p>
+    <div class="social-links">
+      <a href="#">Twitter</a>
+      <a href="#">Instagram</a>
+      <a href="#">GitHub</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
